@@ -1,0 +1,1 @@
+- [x] Create simple HTML shop page in index.html with header, product list, and footer
